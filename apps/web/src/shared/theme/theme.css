@@ -200,7 +200,7 @@ html[data-theme='dark'] .platform .tournament-identity :is(h1, h2, h3) {
   }
 }
 
-html[data-theme='dark'] .public-site :is(.public-brand .jcl-brand-name, .public-header-nav a) {
+html[data-theme='dark'] .public-site :is(.public-brand .site-brand-name, .public-header-nav a) {
   color: #e6edf8;
 }
 html[data-theme='dark'] .public-site .public-art-caption {
@@ -213,7 +213,7 @@ html[data-theme='dark'] .public-site .public-art-caption {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
 }
-.login-brand-row > .jcl-brand {
+.login-brand-row > .site-brand {
   grid-column: 1 / -1;
 }
 @media (max-width: 600px) {

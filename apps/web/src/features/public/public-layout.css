@@ -11,10 +11,6 @@
   padding: 18px max(24px, calc((100% - 1200px) / 2));
   gap: 16px;
 }
-.public-site .public-header .jcl-brand-logo {
-  width: 64px;
-  height: 64px;
-}
 .public-site .public-viewer-label {
   font-size: 13px;
   font-weight: 600;
@@ -59,12 +55,12 @@
   font-weight: 500;
   color: #8c6524;
 }
-.public-site .public-header .jcl-brand-name {
+.public-site .public-header .site-brand-name {
   font-size: 20px;
   line-height: 1.2;
   color: #172b49;
 }
-.public-site .public-header .jcl-brand-name > span {
+.public-site .public-header .site-brand-name > span {
   margin-top: 5px;
   font-size: 11px;
   letter-spacing: 4px;
@@ -134,13 +130,6 @@
   padding-left: 8px;
   color: #ead39a;
   font-weight: 700;
-}
-.public-site .public-tatami-mark img {
-  width: 136px;
-  height: 136px;
-  border: 6px solid #fff;
-  border-radius: 50%;
-  transform: rotate(8deg);
 }
 .public-site .public-art-caption {
   margin-top: 34px;
@@ -407,11 +396,7 @@
     width: 100%;
     padding: 8px 0;
   }
-  .public-site .public-header .jcl-brand-logo {
-    width: 48px;
-    height: 48px;
-  }
-  .public-site .public-header .jcl-brand-name {
+  .public-site .public-header .site-brand-name {
     font-size: 17px;
   }
   .public-site .public-viewer-label {

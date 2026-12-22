@@ -58,7 +58,7 @@ export function PlatformShell({ children }: { children: ReactNode }) {
           >
             ×
           </button>
-          <Link className="platform-logo" href="/tournaments" aria-label="Judo Child League">
+          <Link className="platform-logo" href="/tournaments" aria-label="Qazaq Tatami">
             <Brand />
           </Link>
           <p className="nav-label">{text('РАБОЧЕЕ ПРОСТРАНСТВО', 'ЖҰМЫС КЕҢІСТІГІ')}</p>
@@ -199,7 +199,7 @@ export function PlatformShell({ children }: { children: ReactNode }) {
             {children}
           </main>
           <footer className="platform-footer">
-            Judo Child League
+            Qazaq Tatami
             <span>{text('Система управления соревнованиями', 'Жарыстарды басқару жүйесі')}</span>
           </footer>
         </div>

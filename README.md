@@ -1,4 +1,4 @@
-# Judo Competition
+# Qazaq Tatami
 
 Платформа проведения турниров по дзюдо на русском и казахском. Next.js, NestJS, PostgreSQL/Prisma, WebSocket и независимое TypeScript-ядро. Текущие возможности и ограничения: [статус](docs/STATUS.md). Полный объём требований: [ТЗ](docs/TECHNICAL_SPECIFICATION_RU.md).
 
@@ -20,7 +20,7 @@ npm run dev
 
 Сайт: http://127.0.0.1:4318. API: http://127.0.0.1:4319/api/v1. Публичной регистрации нет. Bootstrap создаёт отсутствующие аккаунты и выводит случайные пароли; существующие пароли сохраняются. Главный администратор создаёт организаторов на `/admin/users`.
 
-Для production-сборки локально: `npm run build`; затем отдельно `npm run start -w @judo/api` и `npm start`. Не запускайте второй сервер API с той же базой. Для PDF необходимы каталог `apps/api/assets/fonts` с Noto Sans и лицензией и `apps/api/assets/brand/jcl-logo.jpg`.
+Для production-сборки локально: `npm run build`; затем отдельно `npm run start -w @judo/api` и `npm start`. Не запускайте второй сервер API с той же базой. Для PDF необходимы каталог `apps/api/assets/fonts` с Noto Sans и лицензией.
 
 ## Работа с турниром
 

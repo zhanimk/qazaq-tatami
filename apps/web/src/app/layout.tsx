@@ -4,7 +4,7 @@ import './globals.css';
 import '../shared/theme/theme.css';
 import { ThemeProvider } from '../shared/theme/provider';
 export const metadata: Metadata = {
-  title: 'Judo Child League — Управление турнирами',
+  title: 'Qazaq Tatami — Управление турнирами',
   description: 'Подготовка и проведение соревнований по дзюдо',
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {

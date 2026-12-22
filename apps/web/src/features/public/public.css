@@ -181,14 +181,10 @@
   border-bottom-color: #b7954e;
   color: #193a64;
 }
-.public-header .jcl-brand-logo {
-  width: 42px;
-  height: 42px;
-}
-.public-header .jcl-brand-name {
+.public-header .site-brand-name {
   font-size: 14px;
 }
-.public-header .jcl-brand-name > span {
+.public-header .site-brand-name > span {
   font-size: 10px;
   letter-spacing: 1.8px;
 }
@@ -532,17 +528,13 @@
   .public-header-tools > span {
     display: none;
   }
-  .public-header .jcl-brand-logo {
-    width: 48px;
-    height: 48px;
-  }
-  .public-header .jcl-brand {
+  .public-header .site-brand {
     gap: 8px;
   }
-  .public-header .jcl-brand-name {
+  .public-header .site-brand-name {
     font-size: 15px;
   }
-  .public-header .jcl-brand-name > span {
+  .public-header .site-brand-name > span {
     font-size: 11px;
   }
   .public-main {

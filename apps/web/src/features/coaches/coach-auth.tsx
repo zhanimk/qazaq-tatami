@@ -143,7 +143,7 @@ export function CoachAuth({ mode }: { mode: 'LOGIN' | 'REGISTER' | 'RESET' | 'LI
             <LanguageSwitch />
           </div>
           <form className="panel coach-auth-card" onSubmit={submit}>
-            <span className="coach-auth-eyebrow">JUDO CHILD LEAGUE</span>
+            <span className="coach-auth-eyebrow">QAZAQ TATAMI</span>
             {(mode === 'LOGIN' || mode === 'REGISTER') && (
               <nav
                 className="coach-auth-tabs"

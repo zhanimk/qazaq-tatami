@@ -30,15 +30,11 @@
   text-decoration: none;
   color: #fff;
 }
-.coach-auth-brand .jcl-brand-name {
+.coach-auth-brand .site-brand-name {
   color: #fff;
 }
-.coach-auth-brand .jcl-brand-name > span {
+.coach-auth-brand .site-brand-name > span {
   color: #dfc181;
-}
-.coach-auth-brand .jcl-brand-logo {
-  width: 54px;
-  height: 54px;
 }
 .coach-auth-story-copy {
   margin-top: 80px;
@@ -307,10 +303,6 @@ html[data-theme='dark'] .coach-auth-card .coach-auth-eyebrow {
   }
   .coach-auth-story {
     padding: 24px;
-  }
-  .coach-auth-brand .jcl-brand-logo {
-    width: 42px;
-    height: 42px;
   }
   .coach-auth-story-copy {
     margin-top: 28px;

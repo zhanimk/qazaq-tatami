@@ -5,7 +5,6 @@ import { PublicInformation } from './public-information';
 import { Brand } from '../../components/layout/brand';
 import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { useSearchParams } from 'next/navigation';
 import { PublicParticipants } from './public-participants';
 import { PublicProtocols } from './public-protocols';
@@ -80,7 +79,7 @@ function Frame({ children }: { children: ReactNode }) {
         {children}
       </main>
       <footer className="public-footer">
-        <span>Judo Child League</span>
+        <span>Qazaq Tatami</span>
         <span>
           {text('Соревнования · участники · результаты', 'Жарыстар · қатысушылар · нәтижелер')}
         </span>
@@ -134,7 +133,7 @@ export function PublicCatalog() {
               />
             </span>
           </div>
-          <p className="kicker">JUDO CHILD LEAGUE · {text('СОРЕВНОВАНИЯ', 'ЖАРЫСТАР')}</p>
+          <p className="kicker">QAZAQ TATAMI · {text('СОРЕВНОВАНИЯ', 'ЖАРЫСТАР')}</p>
           <h1>
             {text('Каждая схватка —', 'Әр белдесу —')}
             <br />
@@ -152,10 +151,10 @@ export function PublicCatalog() {
         </div>
         <div className="public-hero-art" aria-hidden="true">
           <div className="public-tatami-mark">
-            <span>JUDO</span>
-            <Image src="/brand/jcl-logo.jpg" alt="" width={192} height={192} />
+            <span>QAZAQ</span>
+            <span>TATAMI</span>
           </div>
-          <span className="public-art-caption">CHILD LEAGUE</span>
+          <span className="public-art-caption">QAZAQ TATAMI</span>
         </div>
       </div>
       <div className="public-catalog-search" id="public-tournament-catalog">
@@ -318,7 +317,7 @@ export function PublicHub({ id, resultsOnly = false }: { id: string; resultsOnly
         <>
           <div className="public-hero compact">
             <div className="public-event-heading">
-              <p className="public-event-eyebrow">JUDO CHILD LEAGUE</p>
+              <p className="public-event-eyebrow">QAZAQ TATAMI</p>
               <div className="tournament-identity">
                 <TournamentLogo name={t.name} src={t.logoData} large />
                 <h1>{t.name}</h1>

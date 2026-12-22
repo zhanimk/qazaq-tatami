@@ -94,7 +94,7 @@ function ProtocolContent({ tournamentId }: { tournamentId: string }) {
         ) : (
           <>
             <header className="protocol-title">
-              <p>Judo Child League</p>
+              <p>Qazaq Tatami</p>
               <h1>{text('Протокол турнира', 'Турнир хаттамасы')}</h1>
               <h2>{data.tournament.name}</h2>
               <p>

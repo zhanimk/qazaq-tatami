@@ -62,7 +62,7 @@ export class ProtocolPdf {
       autoFirstPage: false,
       bufferPages: true,
       margins: this.margins,
-      info: { Title: `${tournament.name} · ${title}`, Author: 'Judo Child League' },
+      info: { Title: `${tournament.name} · ${title}`, Author: 'Qazaq Tatami' },
     });
     const chunks: Buffer[] = [];
     this.finished = new Promise((resolve, reject) => {
@@ -142,18 +142,12 @@ export class ProtocolPdf {
     }
     if (this.compactHeader) {
       const split = this.width * 0.48;
-      d.image(
-        fileURLToPath(new URL('../../../assets/brand/jcl-logo.jpg', import.meta.url)),
-        36,
-        18,
-        { width: 34, height: 34 },
-      );
       d.font('Bold')
         .fontSize(8)
         .fillColor(ink.navy)
-        .text('JUDO CHILD LEAGUE', 78, 18, { width: split - 50 });
-      d.fontSize(10).text(this.safe(this.tournament.name), 78, 31, {
-        width: split - 50,
+        .text('QAZAQ TATAMI', 36, 18, { width: split - 8 });
+      d.fontSize(10).text(this.safe(this.tournament.name), 36, 31, {
+        width: split - 8,
         height: 34,
         ellipsis: true,
       });
@@ -222,23 +216,17 @@ export class ProtocolPdf {
       .lineWidth(0.6)
       .strokeColor(ink.line)
       .stroke();
-    d.image(
-      fileURLToPath(new URL('../../../assets/brand/jcl-logo.jpg', import.meta.url)),
-      36,
-      compact ? 29 : 32,
-      { width: compact ? 35 : 42, height: compact ? 35 : 42 },
-    );
     d.font('Bold')
       .fontSize(8)
       .fillColor(ink.blue)
-      .text('JUDO CHILD LEAGUE', 90, compact ? 27 : 31, {
-        width: this.width - 68,
+      .text('QAZAQ TATAMI', 36, compact ? 27 : 31, {
+        width: this.width,
         characterSpacing: 1.3,
       });
     d.fontSize(compact ? 11 : 12)
       .fillColor(ink.navy)
-      .text(this.safe(this.tournament.name), 90, compact ? 40 : 45, {
-        width: this.width - 68,
+      .text(this.safe(this.tournament.name), 36, compact ? 40 : 45, {
+        width: this.width,
         height: compact ? 27 : 33,
         ellipsis: true,
       });

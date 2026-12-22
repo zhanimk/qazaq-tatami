@@ -215,7 +215,7 @@ export function TournamentWorkspace({ id }: { id: string }) {
       <div className={styles.heading}>
         <div className={styles.details}>
           <div className={styles.headingCaption}>
-            <span>JUDO CHILD LEAGUE</span>
+            <span>QAZAQ TATAMI</span>
             <span className={styles.phase} data-state={t.status}>
               {t.archivedAt
                 ? text('В архиве', 'Мұрағатта')

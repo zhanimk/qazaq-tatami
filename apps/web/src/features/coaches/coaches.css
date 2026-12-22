@@ -112,11 +112,7 @@
   text-decoration: none;
   padding: 0 8px 34px;
 }
-.coach-sidebar .jcl-brand-logo {
-  width: 52px;
-  height: 52px;
-}
-.coach-sidebar .jcl-brand-name {
+.coach-sidebar .site-brand-name {
   font-size: 16px;
 }
 .coach-sidebar-caption {
@@ -705,17 +701,13 @@
   border-bottom: 1px solid var(--line);
   margin-bottom: 26px;
 }
-.coach-auth-card .coach-header .jcl-brand {
+.coach-auth-card .coach-header .site-brand {
   margin-right: auto;
 }
-.coach-auth-card .jcl-brand-logo {
-  width: 45px;
-  height: 45px;
-}
-.coach-auth-card .jcl-brand-name {
+.coach-auth-card .site-brand-name {
   font-size: 14px;
 }
-.coach-auth-card .jcl-brand-name > span {
+.coach-auth-card .site-brand-name > span {
   font-size: 10px;
 }
 .coach-experience .coach-auth-card .coach-header select {
@@ -845,11 +837,7 @@ html[data-theme='dark'] .coach-badge--waiting {
     width: 17px;
     height: 17px;
   }
-  .coach-sidebar .jcl-brand-logo {
-    width: 40px;
-    height: 40px;
-  }
-  .coach-sidebar .jcl-brand-name {
+  .coach-sidebar .site-brand-name {
     font-size: 14px;
   }
   .coach-topbar {
@@ -978,7 +966,7 @@ html[data-theme='dark'] .coach-badge--waiting {
     width: 100%;
     justify-content: center;
   }
-  .coach-auth-card .coach-header .jcl-brand {
+  .coach-auth-card .coach-header .site-brand {
     width: 100%;
     margin-bottom: 8px;
   }

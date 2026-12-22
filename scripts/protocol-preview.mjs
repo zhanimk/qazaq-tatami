@@ -90,7 +90,7 @@ const category = {
 };
 const tournament = {
   id: 'sample-tournament',
-  name: 'ОБРАЗЕЦ · Кубок Judo Child League',
+  name: 'ОБРАЗЕЦ · Кубок Qazaq Tatami',
   city: 'Алматы',
   venue: 'Учебный пример · данные вымышлены',
   startDate: '2026-10-10',

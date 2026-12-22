@@ -112,7 +112,7 @@ export function TournamentList() {
     <>
       <div className="page-heading">
         <div>
-          <p className="kicker">JUDO CHILD LEAGUE</p>
+          <p className="kicker">QAZAQ TATAMI</p>
           <h1>{text('Соревнования', 'Жарыстар')}</h1>
           <p>
             {text(

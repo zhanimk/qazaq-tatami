@@ -284,7 +284,7 @@ export function CoachPortal() {
       </a>
       <div className="coach-portal-layout">
         <aside className="coach-sidebar">
-          <Link href="/coach" className="coach-brand-link" aria-label="Judo Child League">
+          <Link href="/coach" className="coach-brand-link" aria-label="Qazaq Tatami">
             <Brand />
           </Link>
           <span className="coach-sidebar-caption">
@@ -349,7 +349,7 @@ export function CoachPortal() {
           <main className="coach-content" id="coach-content">
             <div className="coach-page-heading">
               <div>
-                <p className="coach-eyebrow">JUDO CHILD LEAGUE</p>
+                <p className="coach-eyebrow">QAZAQ TATAMI</p>
                 <h1>
                   {section === 'overview'
                     ? text('Кабинет тренера', 'Жаттықтырушы кабинеті')
@@ -731,7 +731,7 @@ export function CoachPortal() {
             )}
           </main>
           <footer className="coach-footer">
-            Judo Child League <span>{text('Кабинет тренера', 'Жаттықтырушы кабинеті')}</span>
+            Qazaq Tatami <span>{text('Кабинет тренера', 'Жаттықтырушы кабинеті')}</span>
           </footer>
         </div>
       </div>
